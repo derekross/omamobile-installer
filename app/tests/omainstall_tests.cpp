@@ -932,7 +932,7 @@ private slots:
                      "read hello; read start\n"
                      "printf '{\"type\":\"screen\",\"screen\":%s}\\n' \"$(tr -d '\\n' < '" + Tests.toUtf8() + "/fixtures/screens/phone.json')\"\n"
                      "read action\n"
-                     "kill -SEGV $$\n");
+                     "kill -KILL $$\n");
         script.close();
         QVERIFY(QFile::setPermissions(tool, QFile::ReadOwner | QFile::WriteOwner | QFile::ExeOwner));
         qputenv("OMAINSTALL_TOOL", tool.toUtf8());
